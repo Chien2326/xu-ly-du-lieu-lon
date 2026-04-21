@@ -1,0 +1,6 @@
+pyspark
+kaggle
+pandas
+matplotlib
+seaborn
+python-dotenv
